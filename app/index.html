@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HomeLedger — a household budget planner. Plan the month, track every expense, and reach your savings goals.">
+<meta name="theme-color" content="#143829">
+<title>HomeLedger — Household Budget Planner</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">household budget planner</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/planner" data-route="planner">Planner</a>
+      <a href="#/expenses" data-route="expenses">Expenses</a>
+      <a href="#/goals" data-route="goals">Savings Goals</a>
+      <a href="#/tips" data-route="tips">Guides</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>HomeLedger</strong> — plan the month, track every dollar, and save for what matters.</p>
+    <p class="fineprint">Your figures stay in this browser (local storage). Nothing is sent anywhere. Figures shown are a sample household you can edit or clear.</p>
+  </div>
+</footer>
+</body>
+</html>
